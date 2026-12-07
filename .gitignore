@@ -1,0 +1,8 @@
+*.exe
+*.log
+*.zip
+*.cer
+*.pfx
+*.lnk
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+# 4K monitörün hoparlör adında geçen kelime
+hoparlor=M70D
+
+# Sadece Windows'un varsayılan ses çıkışı bu cihazken yönlendirme çalışır
+# (kulaklık vb. bağlıyken uygulama otomatik pasif olur; boş bırakılırsa her zaman çalışır)
+aktif_hoparlor=Hoparlör (Realtek
+
+# Bu genişlikten (gerçek piksel) büyük ekran "4K ekran" sayılır
+min_genislik=3400
+
+# Dokunulmayacak programlar (tarayıcıları kendi eklentileri hallediyor)
+haric=chrome,firefox,msedge,audiodg

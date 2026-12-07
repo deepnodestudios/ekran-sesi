@@ -1,0 +1,66 @@
+EKRAN SESİ — Format Sonrası Kurulum Paketi (v1.1)
+===================================================
+
+Bu paket, bilgisayarını formatladıktan sonra Ekran Sesi uygulamasını ve
+tarayıcı eklentilerini dakikalar içinde tekrar kurabilmen için hazırlandı.
+
+Ne yapar?
+- Penceresi 4K monitörde (M70D) olan programların ve tarayıcı sekmelerinin
+  sesini otomatik olarak monitör hoparlörüne gönderir; diğer ekrana alınca
+  normal hoparlöre döndürür.
+- Bilgisayarın aktif ses çıkışı "Hoparlör (Realtek(R) Audio)" değilken
+  (örneğin kulaklık bağlıyken) hem Windows uygulaması hem tarayıcı eklentileri
+  kendiliğinden pasif olur, sese hiç dokunmaz.
+
+
+1) TEK TIKLA KURULUM (Windows Uygulaması)
+----------------------------------------
+1. Bu klasördeki KUR.bat dosyasına çift tıkla.
+2. İlk kez kuruyorsan Windows "Bu sertifikaya güvenilsin mi?" diye
+   sorabilir — "Evet"e tıkla (programı bu bilgisayarda imzalı ve güvenli
+   tanıması içindir).
+3. Kurulum:
+   - Uygulamayı %LOCALAPPDATA%\Programs\EkranSesi klasörüne kopyalar,
+   - Bilgisayar açılışında otomatik başlaması için kısayol ekler,
+   - Uygulamayı hemen arka planda başlatır.
+
+Kurulum tamamlanınca açılan menüden tarayıcı adımlarını kolayca
+yapabilirsin:
+
+
+2) CHROME EKLENTİSİ (KUR.bat menüsünden "1"e bas)
+------------------------------------------------
+- Menüde 1'e bastığında eklenti klasörü otomatik açılır ve yolu panoya
+  kopyalanır.
+- Chrome'da adres çubuğuna  chrome://extensions  yaz ve Enter'a bas.
+- Sağ üstten "Geliştirici modu"nu aç.
+- "Paketlenmemiş öğe yükle"ye tıkla, adres kutusuna Ctrl+V ile yapıştırıp
+  klasörü seç.
+
+
+3) FIREFOX BETİĞİ (KUR.bat menüsünden "2"ye bas)
+------------------------------------------------
+- Firefox'a Violentmonkey eklentisini kur:
+  https://addons.mozilla.org/firefox/addon/violentmonkey/
+- Menüde 2'ye bastığında ekran-sesi.user.js betiği otomatik olarak
+  panoya kopyalanır.
+- Violentmonkey simgesi > + (Yeni betik) > sayfadakileri sil > Ctrl+V ile
+  yapıştır > "Kaydet ve kapat".
+
+
+4) HER SİTEDE İLK SEFER
+-----------------------
+Bir siteden (YouTube vb.) ilk kez 4K ekranda video oynattığında tarayıcı
+"mikrofon izni" ister. "İzin ver" de (Firefox'ta "Bu kararı hatırla"yı
+işaretle). Tarayıcı hoparlör listesini yalnızca bu izinle verir; mikrofon
+kesinlikle kullanılmaz ve hemen kapatılır.
+
+
+5) KALDIRMA VE SORUN GİDERME
+----------------------------
+- Tamamen kaldırmak için: KALDIR.bat dosyasına çift tıkla.
+- Ayarları değiştirmek için:
+  %LOCALAPPDATA%\Programs\EkranSesi\windows-uygulamasi\ayarlar.txt
+- Nadiren Windows Defender yeni kurulmuş bir uygulamayı sorarsa:
+  Windows Güvenliği > Virüs ve tehdit koruması > Dışlamalar kısmından
+  %LOCALAPPDATA%\Programs\EkranSesi klasörünü ekleyebilirsin.
